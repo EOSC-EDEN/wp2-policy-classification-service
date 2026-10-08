@@ -6,7 +6,7 @@
   ]
  },
  "access": {
-  "action": "unpack",
+  "action": "access",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/unp"
   ]
