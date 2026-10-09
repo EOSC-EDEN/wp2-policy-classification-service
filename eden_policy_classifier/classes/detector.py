@@ -272,6 +272,6 @@ class PolicyDetector:
         return detected_policies
 
 
-d = PolicyDetector()
-cl = d.classify('principles and guidelines for access')
-print(cl)
+#d = PolicyDetector()
+#cl = d.classify('principles and guidelines for access')
+#print(cl)
