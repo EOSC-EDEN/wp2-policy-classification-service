@@ -133,7 +133,7 @@ class PolicyDetector:
         # returns (suffix, action, target)
         # e.g. data management policy => (policy, manage, data)
         actions = []
-        suffix = None
+        suffix = []
         targets = []
         for t in term.lower().split():
             if t not in rules.STOP_WORDS:
@@ -142,7 +142,7 @@ class PolicyDetector:
                     action = action_rec.get("action")
                     actions.append(action)
                 if t in rules.POLICY_SUFFIXES:
-                    suffix = t
+                    suffix.append(t)
                 if t in rules.POLICY_TARGETS:
                     targets.append(t)
 
@@ -155,19 +155,17 @@ class PolicyDetector:
 
         term_doc = self.nlp(term)
         t_suff, t_action, t_target = self._get_policy_components(term)
-        #term, t_suff, t_action, t_target)
 
-        act_suff_doc = self.nlp(t_action[0]+' '+t_suff)
+        act_suff_doc = self.nlp(t_action[0]+' '+t_suff[0])
 
         for policy, policy_record in self.policy_vocab_dict.items():
             semantic_score = 0
             if term.lower() == policy or (len(term_doc) > 1 and (t_action or t_target) and t_suff):
 
-
                 semantic_score = (
                         term_doc.similarity(policy_record.get('doc')) * 100
                 )
-                #fallsback just take action and suffix
+                #fallsback just take first action and suffix
                 if semantic_score <= treshold and t_suff and t_action:
                     semantic_score = max(
                         (term_doc.similarity(policy_record.get('doc')) * 100),
@@ -270,7 +268,6 @@ class PolicyDetector:
         )
 
         return detected_policies
-
 
 #d = PolicyDetector()
 #cl = d.classify('principles and guidelines for access')
