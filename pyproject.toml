@@ -40,7 +40,7 @@ license = { text = "MIT" }
 name = "eden-policy-classifier"
 readme = "README.md"
 requires-python = "~=3.13"  # at the moment only Python 3.13 is supported
-version = "0.0.2"
+version = "0.0.3"
 
 
 [tool.setuptools.packages.find]
