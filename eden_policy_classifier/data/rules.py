@@ -180,6 +180,11 @@ suffix_lower_rule =  {
     "POS": {"IN": ["NOUN", "PROPN"]}
 }
 
+generic_descriptor = {
+    "TAG": {"IN": ["JJ", "NN", "NNS", "NNP", "NNPS", "VBG"]},
+    "LOWER": {"NOT_IN": POLICY_SUFFIXES},
+    "OP": "{1,3}"
+}
 
 uppercase_org_acronym = {
     "label": "ACR",
@@ -192,19 +197,118 @@ up_to_three_nouns_not_suffix = {
     "OP": "{1,5}" # apple and banana and carot
 }
 
-up_to_three_nouns_not_suffix_optional = {
+'''up_to_three_nouns_not_suffix_optional = {
     "POS": {"IN": ["ADJ", "NOUN", "PROPN","CCONJ"]},
     "LOWER": {"NOT_IN": POLICY_SUFFIXES},
     "OP": "{0,5}" # apple and banana and carot
+}'''
+
+up_to_three_nouns_not_suffix_optional = {
+    "TAG": {"IN": ["JJ", "NN", "NNS", "NNP", "NNPS", "CC", "VBG"]},
+    "LOWER": {"NOT_IN": POLICY_SUFFIXES},
+    "OP": "{0,5}"
 }
 
 end_with_noun_not_suffix = {
-        "POS": {"IN": ["NOUN", "PROPN"]},  # CCONJ bewusst ausgeschlossen
+        "POS": {"IN": ["NOUN", "PROPN"]},  #
         "LOWER": {"NOT_IN": POLICY_SUFFIXES}
     }
 
+### new
 
 policy_patterns = [
+    {
+        "label": "POLICY",
+        "id": "1_descriptor_suffix",
+        "pattern":
+        # e.g. general data policy, data management policy,
+            [
+                generic_descriptor,
+                suffix_lower_rule,
+            ]
+    },
+    {
+        "label": "POLICY",
+        "id": "2_descriptor_and_descriptor_suffix",
+        "pattern":
+        # e.g. general data and information policy, data management and information handling policy,
+            [
+                generic_descriptor,
+                {"LOWER": {"IN": ["and", "&"]}},
+                generic_descriptor,
+                suffix_lower_rule,
+            ]
+    },
+    {
+        "label": "POLICY",
+        "id": "3_suffix_of_descriptor",
+        "pattern":
+        # e.g. terms of use, policy for data management,
+            [
+                suffix_lower_rule,
+                {"LOWER": {"IN": ["of", "for", "on", "to"]}},
+                {"LOWER": "the", "OP": "?"},
+                generic_descriptor
+            ]
+    },
+    {
+        "label": "POLICY",
+        "id": "4_suffix_and_suffix_of_descriptor",
+        "pattern":
+        # e.g. terms and conditions of data
+            [
+                suffix_lower_rule,
+                {"LOWER": {"IN": ["and", "&"]}},
+                suffix_lower_rule,
+                {"LOWER": {"IN": ["of", "for", "on", "to"]}},
+                {"LOWER": "the", "OP": "?"},
+                generic_descriptor
+            ]
+    },
+    {
+        "label": "POLICY",
+        "id": "5_suffix_and_suffix_of_descriptor_and_descriptor",
+        "pattern":
+        # e.g. terms and conditions of data and information,
+            [
+                suffix_lower_rule,
+                {"LOWER": {"IN": ["and", "&"]}},
+                suffix_lower_rule,
+                {"LOWER": {"IN": ["of", "for", "on", "to"]}},
+                {"LOWER": "the", "OP": "?"},
+                generic_descriptor,
+                {"LOWER": {"IN": ["and", "&"]}},
+                generic_descriptor
+            ]
+    },
+    {
+        "label": "POLICY",
+        "id": "6_descriptor_suffix_and_suffix",
+        "pattern":
+        # terms and conditions,
+            [
+
+                suffix_lower_rule,
+                {"LOWER": {"IN": ["and", "&"]}},
+                suffix_lower_rule
+            ]
+    },
+    {
+        "label": "POLICY",
+        "id": "7_suffix_and_suffix",
+        "pattern":
+        # terms and conditions,
+            [
+                suffix_lower_rule,
+                {"LOWER": {"IN": ["and", "&"]}},
+                suffix_lower_rule
+            ]
+    },
+]
+
+##### old
+
+policy_patterns_old = [
     {
       "label": "POLICY",
      "id": "1_suffix_and_suffix_for_some_adj_nouns",
@@ -214,7 +318,7 @@ policy_patterns = [
                 suffix_lower_rule,
                 {"LOWER": {"IN": ["and", "&"]}},
                 suffix_lower_rule,
-              {"LOWER": {"IN":["of","for","on","to","in"]}},
+              {"LOWER": {"IN":["of","for","on","to"]}},
                {"LOWER": {"IN":["the"]},"OP": "?"},
             # Optional descriptive noun(s) or proper noun(s),
             up_to_three_nouns_not_suffix_optional,
@@ -259,7 +363,7 @@ policy_patterns = [
             {"POS": "ADJ", "OP": "?"},
             suffix_lower_rule,
             # Optional 'of'
-            {"LOWER": {"IN":["of","for","on","to","in"]}},
+            {"LOWER": {"IN":["of","for","on","to"]}},
             # Optional descriptive noun(s) or proper noun(s)
             up_to_three_nouns_not_suffix_optional,
             end_with_noun_not_suffix
@@ -270,7 +374,7 @@ policy_patterns = [
         "id": "6_suffix_for_some_noun_adj",
         "pattern": [
             suffix_lower_rule,
-            {"LOWER": {"IN":["of","for","on","to","in"]}},
+            {"LOWER": {"IN":["of","for","on","to"]}},
             {"LOWER": {"IN":["the"]},"OP": "?"},      # Optional
             up_to_three_nouns_not_suffix_optional,
             end_with_noun_not_suffix
@@ -306,3 +410,9 @@ org_patterns = [
         ]
     }
 ]
+
+#related ..
+#following
+#new
+#scripts and code
+#self-written code

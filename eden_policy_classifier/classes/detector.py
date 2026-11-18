@@ -1,3 +1,4 @@
+import math
 import re
 
 import requests
@@ -6,6 +7,10 @@ import spacy
 import json
 import os
 
+from jsonschema.exceptions import best_match
+from spacy.matcher import Matcher
+from spacy.tokens import Span
+
 import eden_policy_classifier.data.rules as rules
 from spacy.util import compile_infix_regex
 from spacy.language import Language
@@ -13,6 +18,8 @@ from spacy.language import Language
 from readability import Document
 
 from rdflib import Graph, Namespace, SKOS, RDFS
+
+from wordfreq import zipf_frequency
 
 import logging
 logging.basicConfig(
@@ -52,37 +59,166 @@ class PolicyDetector:
         # Apply tokenizer change
         self.nlp.tokenizer.infix_finditer = infix_re.finditer
 
-        BLACKLIST = ["computer code", "source code"]
+        self.POLICY_BLACKLIST = ["depositing code", "computer code", "source code", "software licence", "due notice", "http status code","ontology term", "technical term", "employment contract"]
+        self.ADJECTIVE_BLACKLIST =[
+            'actual', 'aforementioned', 'appropriate', 'available',
+            'common',
+            'different',
+            'existing',
+            'following','full',
+            'mutual',
+            'new',
+            'open', 'old',
+            'prior',
+            'related', 'remaining', 'restrictive',
+            'same', 'separate', 'several', 'similar', 'standardised','such',
+            'unenforceable',
+            'valid'
+        ]
 
-        @Language.component("remove_bad_policy_matches")
-        def remove_bad_policy_matches(doc):
-            doc.ents = [
-                ent for ent in doc.ents
-                if not (
-                        ent.label_ == "POLICY"
-                        and any(bad in ent.text.lower() for bad in BLACKLIST)
-                )
-            ]
-
-            return doc
 
         org_ruler = self.nlp.add_pipe("entity_ruler", before='ner', config={"overwrite_ents": True, "validate": True},
                                       name="org_ruler")
         org_acronym_ruler = self.nlp.add_pipe("entity_ruler", before='ner',
                                               config={"overwrite_ents": False, "validate": True},
                                               name="org_acronym_ruler")
-        policy_ruler = self.nlp.add_pipe("entity_ruler", before='ner',
+        '''policy_ruler = self.nlp.add_pipe("entity_ruler", before='ner',
                                          config={"overwrite_ents": False, "validate": True},
                                          name="policy_ruler")
-        self.nlp.add_pipe("remove_bad_policy_matches", after="policy_ruler")
+        self.nlp.add_pipe("remove_bad_policy_matches", after="policy_ruler")'''
+
+        self.policy_matcher = Matcher(self.nlp.vocab)
+        for pattern in rules.policy_patterns:
+            self.policy_matcher.add(
+                pattern["id"],
+                [pattern["pattern"]]
+            )
 
         org_list = self._load_org_names()
         org_patterns = [{"label": "ORG", "pattern": term_to_pattern(org)} for org in org_list]
         rules.org_patterns.extend(org_patterns)
 
-        policy_ruler.add_patterns(rules.policy_patterns)
+        #policy_ruler.add_patterns(rules.policy_patterns)
         org_ruler.add_patterns(rules.org_patterns)
         org_acronym_ruler.add_patterns([rules.uppercase_org_acronym])
+
+    def _match_policies(self, doc):
+        matches  = self.policy_matcher(doc)
+        policy_spans = [
+            Span(
+                doc,
+                start,
+                end,
+                span_id=match_id
+            )
+            for match_id, start, end in matches
+        ]
+        doc.spans["policies"] = policy_spans
+        doc.spans["policies"] = self._remove_bad_policy_matches(policy_spans)
+
+    def _is_bad_adjective_match(self, span):
+        tokens = [token for token in span if not token.is_punct]
+
+        return (
+                len(tokens) == 2
+                and tokens[0].text.casefold() in {
+                    word.casefold()
+                    for word in self.ADJECTIVE_BLACKLIST
+                }
+        )
+
+    def _trim_descriptor_span(self, span):
+        descriptor_rules = {
+            "3_suffix_of_descriptor",
+            "4_suffix_and_suffix_of_descriptor",
+            "5_suffix_and_suffix_of_descriptor_and_descriptor",
+        }
+
+        if span.id_ not in descriptor_rules:
+            return span
+
+        end = span.end
+
+        while end > span.start and span.doc[end - 1].pos_ not in ["NOUN", "PROPN"]:
+            end -= 1
+
+        if end == span.start:
+            return None
+
+        if end != span.end:
+            return Span(
+                span.doc,
+                span.start,
+                end,
+                label=span.label,
+                span_id=span.id,
+            )
+
+        return span
+
+    def _remove_bad_policy_matches(self, policy_spans):
+
+        bad_spans = []
+        corrected_spans = []
+
+        for original_span in policy_spans:
+            span = original_span
+            tokens = [token for token in span if not token.is_punct]
+
+            # 1. Empty spans
+            if not tokens:
+                bad_spans.append(original_span)
+                continue
+
+            # 2. Starts or ends with a conjunction
+            if tokens[0].pos_ == "CCONJ" or tokens[-1].pos_ == "CCONJ":
+                bad_spans.append(original_span)
+                continue
+
+            # 3. Blacklist
+            if any(
+                    word.casefold() in span.text.casefold()
+                    for word in self.POLICY_BLACKLIST
+            ):
+                bad_spans.append(original_span)
+                continue
+
+            # 4. Three tokens with conjunction in the middle
+            if (
+                    len(tokens) == 3
+                    and tokens[1].pos_ == "CCONJ"
+                    and tokens[0].text.lower() not in rules.POLICY_SUFFIXES
+                    and tokens[2].text.lower() not in rules.POLICY_SUFFIXES
+            ):
+                bad_spans.append(original_span)
+                continue
+
+            # 5. Trim descriptor spans
+            span = self._trim_descriptor_span(span)
+
+            if span is None:
+                bad_spans.append(original_span)
+                continue
+
+            # 6. Check adjective blacklist AFTER trimming
+            if self._is_bad_adjective_match(span):
+                bad_spans.append(original_span)
+                continue
+
+            corrected_spans.append(span)
+
+        # 7. Remove all spans overlapping a bad span
+        filtered_spans = [
+            span
+            for span in corrected_spans
+            if not any(
+                min(span.end, bad.end) - max(span.start, bad.start) > 1
+                for bad in bad_spans
+            )
+        ]
+
+        # 8. Keep longest non-overlapping spans
+        return spacy.util.filter_spans(filtered_spans)
 
     def _set_policy_vocab(self):
         #loads policy terms from the PTV vocab
@@ -123,6 +259,17 @@ class PolicyDetector:
             org_list = json.load(f)
         return org_list
 
+    def _get_span_frequency(self, span):
+        tokens = [token for token in span if not token.is_punct]
+
+        if not tokens:
+            return None
+
+        return sum(
+            zipf_frequency(token.lemma_.lower(), "en")
+            for token in tokens
+        ) / len(tokens)
+
     def _set_actions(self):
         par_path = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
         act_path = os.path.join(par_path, "data", "activities.json")
@@ -136,34 +283,48 @@ class PolicyDetector:
         suffix = []
         targets = []
         for t in term.lower().split():
+            #print(term.lower().split())
             if t not in rules.STOP_WORDS:
                 if t in self.policy_actions or t.strip('s') in self.policy_actions:
                     action_rec = self.policy_actions.get(t) or self.policy_actions.get(t.strip('s'))
                     action = action_rec.get("action")
                     actions.append(action)
-                if t in rules.POLICY_SUFFIXES:
+                if t in rules.POLICY_SUFFIXES: # plural forms also are in POLICY_SUFFIXES list
                     suffix.append(t)
                 if t in rules.POLICY_TARGETS:
                     targets.append(t)
+            #print(suffix, actions, targets)
 
         return suffix, actions, targets
 
     def _get_best_policy_term(self, term, treshold = 80):
-        #print(term)
+        #print('TERM: ',term)
 
         candidates = []
-
+        generic_candidates = []
+        generic_suff_doc = None
         term_doc = self.nlp(term)
+        t_activity = None
         t_suff, t_action, t_target = self._get_policy_components(term)
-
-        act_suff_doc = self.nlp(t_action[0]+' '+t_suff[0])
+        if 'manage' in t_action:
+            t_action.remove('manage')
+        if t_action:
+            t_activity = self.policy_actions.get(t_action[-1]).get("activity")
+        if t_activity:
+            act_suff_doc = self.nlp(t_activity + ' ' + t_suff[0])
+            generic_suff_doc = self.nlp(t_activity + ' policy')
+        elif t_target:
+            act_suff_doc = self.nlp(t_target[0] + ' ' + t_suff[0])
+        else:
+            act_suff_doc = None
 
         for policy, policy_record in self.policy_vocab_dict.items():
             semantic_score = 0
+            treshold_add = 0
             if term.lower() == policy or (len(term_doc) > 1 and (t_action or t_target) and t_suff):
-
+                generic_match = False
                 semantic_score = (
-                        term_doc.similarity(policy_record.get('doc')) * 100
+                    term_doc.similarity(policy_record.get('doc')) * 100
                 )
                 #fallsback just take first action and suffix
                 if semantic_score <= treshold and t_suff and t_action:
@@ -171,14 +332,28 @@ class PolicyDetector:
                         (term_doc.similarity(policy_record.get('doc')) * 100),
                         (act_suff_doc.similarity(policy_record.get('doc')) * 100)
                     )
+                #fallback2: take action+ policy term
+                if semantic_score <= treshold and t_action:
+                    semantic_score = max(
+                        (term_doc.similarity(policy_record.get('doc')) * 100),
+                        (generic_suff_doc.similarity(policy_record.get('doc')) * 100)
+                    )
+                    generic_match = True
 
             term_id = policy_record.get('id')
 
             if semantic_score > treshold:
-                candidates.append(
+                if generic_match:
+                    generic_candidates.append(
                     {'id': term_id ,'term':policy, 'score': semantic_score, 'activity': t_action}
                 )
+                else:
+                    candidates.append(
+                        {'id': term_id ,'term':policy, 'score': semantic_score, 'activity': t_action}
+                    )
 
+        if not candidates:
+            candidates = generic_candidates
         if candidates:
             candidates = [c for c in candidates if c.get('score') >= treshold]
             candidates.sort(
@@ -203,26 +378,43 @@ class PolicyDetector:
             raw_soup = BeautifulSoup(raw_html, 'html.parser')
             boiler_html = re.sub(r"\s+", " ", boiler_html)
             boiler_soup = BeautifulSoup(boiler_html, 'html.parser')
-            raw_headings = [h.get_text(strip=True) for h in raw_soup.find_all(["h1", "h2", "h3", "h4"])]
-            raw_title = raw_soup.find('title').get_text(strip=True)
+            raw_headings = [h.get_text(strip=True).lower().capitalize() for h in raw_soup.find_all(["h1", "h2", "h3", "h4"])]
+            raw_title = raw_soup.find('title').get_text(strip=True).lower().capitalize()
 
             boiler_text = boiler_soup.get_text('; ')
             if raw_headings:# a little boost for headings
                 doc_text = raw_title+'. '+', '.join(raw_headings)+'. '+boiler_text
-            #print(doc_text)
+            #print('TITLE: ',raw_title, raw_headings)
+            # Final cleaning
+            doc_text = doc_text.replace('|',' ,')
+            doc_text  = re.sub(r"[^\w\s.,;:!?()\-/'\"]", " ", doc_text)
+            doc_text = re.sub(r"\s+", " ", doc_text)
+            #print(doc_text[:400])
         nlp_doc = self.nlp(doc_text)
 
+        #match policy terms
         policy_ents = {}
+        span_frequency ={}
+        self._match_policies(nlp_doc)
+        for policy_span in nlp_doc.spans["policies"]:
+            if len(policy_span) >= 2:
+                if policy_span.text.lower() not in policy_ents:
+                    policy_ents[policy_span.text.lower()] = 1
+                else:
+                    policy_ents[policy_span.text.lower()] += 1
+                span_frequency[policy_span.text.lower()] = self._get_span_frequency(policy_span)
+
+
+        '''policy_ents = {}
         for ent in nlp_doc.ents:
-            if ent.label_=='POLICY':
+            if ent.label_=='POLICY' and len(ent) >= 2:
                 if ent.text.lower() not in policy_ents:
                     policy_ents[ent.text.lower()] = 1
                 else:
-                    policy_ents[ent.text.lower()] += 1
+                    policy_ents[ent.text.lower()] += 1'''
 
         #count detected policy entities
         policy_ents = {k: v for k, v in sorted(policy_ents.items(), key=lambda item: item[1],reverse=True)}
-
         detected_policies = {}
 
         #classify
@@ -236,7 +428,8 @@ class PolicyDetector:
                 #'id': policy_id,
                 'score': policy_score,
                 'count': policy_count,
-                'activity': policy_act
+                'activity': policy_act,
+                'frequency_score': span_frequency[policy_name]
             }
             if policy_id not in detected_policies:
                 #suffix, actions, targets = self._get_policy_components(policy_name)
@@ -270,5 +463,11 @@ class PolicyDetector:
         return detected_policies
 
 #d = PolicyDetector()
-#cl = d.classify('principles and guidelines for access')
+#cl = d.classify("We encourage depositors who have restricted access dataset to include a Data Access Protocol (e.g. with this template from DANS) with their dataset. If this is available it provides you with detailed information about the reuse conditions a depositors applies.")
+#cl = d.classify('The museum has a deposit policy and a processing addendum and a licence for reuse and a Mission Statement and a Collection development policy and a Exit scenario plan as well as a Emulation and rendering policy')
+#cl = d.classify("we have another rule for ongoing solutions ongoing  and some terms of article and a policy for data management and several licences in the data stations and we are using specific software licences")
+#cl = d.classify("Termination of this agreement does not affect any prior valid agreements made by either party with third parties. If any term of this agreement is held by a court of competent jurisdiction to be invalid or unenforceable, then this agreement, including all of the remaining terms, will remain in full force and effect as if such invalid or unenforceable term had never been included.")
+#res = requests.get("https://arche.acdh.oeaw.ac.at/browser/terms-of-use")
+#cl = d.classify(res.text)
+#cl = d.classify("The following terms and conditions apply to the use of resources and services provided by ARCHE. Rules for acquisition, Terms of Use, ARCHE. Main navigation, Mobile Navigation, User account menu, Terms of Use, , 1. Definitions ,, , 2. Deposition of Resources ")
 #print(cl)
