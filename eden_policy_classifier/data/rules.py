@@ -145,8 +145,21 @@ POLICY_TARGETS = [
     "archives"
 ]
 
-NOT_A_POLICY =[
-    'computer code']
+# Exceptions: phrases that contain a known activity/target word but are still
+# no policy. Only needed for those cases - everything without a domain word
+# is rejected anyway by the positive list (see DESCRIPTOR_WHITELIST).
+NOT_A_POLICY = [
+    'depositing code',
+    'source code',
+    'software licence',
+]
+
+# Additional descriptor words that make a candidate a policy term.
+# Activities (activities.json), POLICY_TARGETS and all words from the PTV labels
+# are already included automatically - add only what is missing,
+# e.g. words found via PolicyDetector.get_rejected_candidates().
+DESCRIPTOR_WHITELIST = [
+]
 
 ORG_SUFFIXES = [
     "office",
@@ -410,9 +423,3 @@ org_patterns = [
         ]
     }
 ]
-
-#related ..
-#following
-#new
-#scripts and code
-#self-written code
