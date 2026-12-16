@@ -1,565 +1,687 @@
 {
- "access": {
-  "action": "access",
-  "references": [
-   "https://w3id.org/oac#Access"
-  ]
+ "acceptance": {
+  "action": "accept",
+  "activity": "accepting",
+  "references": []
+ },
+ "accepting": {
+  "action": "accept",
+  "activity": "accepting",
+  "references": []
+ },
+ "accept": {
+  "action": "accept",
+  "activity": "accepting",
+  "references": []
  },
  "accessibility": {
   "action": "access",
+  "activity": "accessing",
   "references": [
    "https://w3id.org/oac#Access"
   ]
  },
  "accessing": {
   "action": "access",
+  "activity": "accessing",
+  "references": [
+   "https://w3id.org/oac#Access"
+  ]
+ },
+ "access": {
+  "action": "access",
+  "activity": "accessing",
   "references": [
    "https://w3id.org/oac#Access"
   ]
  },
  "accessioning": {
   "action": "accession",
+  "activity": "accessioning",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/acc"
   ]
  },
  "accession": {
   "action": "accession",
+  "activity": "accessioning",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/acc"
   ]
  },
+ "accruing": {
+  "action": "accrue",
+  "activity": "accruing",
+  "references": []
+ },
  "accrue": {
   "action": "accrue",
+  "activity": "accruing",
   "references": []
  },
  "accrual": {
   "action": "accrue",
-  "references": []
- },
- "accruing": {
-  "action": "accrue",
-  "references": []
- },
- "acquire": {
-  "action": "acquire",
+  "activity": "accruing",
   "references": []
  },
  "acquiring": {
   "action": "acquire",
+  "activity": "acquiring",
   "references": []
  },
  "acquisition": {
   "action": "acquire",
+  "activity": "acquiring",
   "references": []
  },
- "adding": {
+ "acquire": {
+  "action": "acquire",
+  "activity": "acquiring",
+  "references": []
+ },
+ "add": {
   "action": "add",
+  "activity": "adding",
   "references": [
    "https://w3id.org/ods/add"
   ]
  },
  "addition": {
   "action": "add",
+  "activity": "adding",
   "references": [
    "https://w3id.org/ods/add"
   ]
  },
- "add": {
+ "adding": {
   "action": "add",
+  "activity": "adding",
   "references": [
    "https://w3id.org/ods/add"
   ]
  },
  "append": {
   "action": "append",
+  "activity": "appending",
   "references": [
    "http://www.w3.org/ns/odrl/2/append"
   ]
  },
  "aggregation": {
   "action": "aggregate",
-  "references": [
-   "http://www.w3.org/ns/odrl/2/aggregate"
-  ]
- },
- "aggregating": {
-  "action": "aggregate",
+  "activity": "aggregating",
   "references": [
    "http://www.w3.org/ns/odrl/2/aggregate"
   ]
  },
  "aggregate": {
   "action": "aggregate",
+  "activity": "aggregating",
   "references": [
    "http://www.w3.org/ns/odrl/2/aggregate"
   ]
  },
- "annotation": {
-  "action": "annotate",
+ "aggregating": {
+  "action": "aggregate",
+  "activity": "aggregating",
   "references": [
-   "http://www.w3.org/ns/odrl/2/annotate"
+   "http://www.w3.org/ns/odrl/2/aggregate"
   ]
  },
  "annotating": {
   "action": "annotate",
+  "activity": "annotating",
   "references": [
    "http://www.w3.org/ns/odrl/2/annotate"
   ]
  },
  "annotate": {
   "action": "annotate",
+  "activity": "annotating",
   "references": [
    "http://www.w3.org/ns/odrl/2/annotate"
   ]
  },
- "anonymisation": {
-  "action": "anonymize",
+ "annotation": {
+  "action": "annotate",
+  "activity": "annotating",
   "references": [
-   "http://www.w3.org/ns/odrl/2/anonymize"
+   "http://www.w3.org/ns/odrl/2/annotate"
   ]
  },
  "anonymize": {
   "action": "anonymize",
+  "activity": "anonymizing",
   "references": [
    "http://www.w3.org/ns/odrl/2/anonymize"
   ]
  },
  "anonymizing": {
   "action": "anonymize",
+  "activity": "anonymizing",
   "references": [
    "http://www.w3.org/ns/odrl/2/anonymize"
   ]
  },
  "anonymization": {
   "action": "anonymize",
+  "activity": "anonymizing",
+  "references": [
+   "http://www.w3.org/ns/odrl/2/anonymize"
+  ]
+ },
+ "anonymisation": {
+  "action": "anonymize",
+  "activity": "anonymizing",
   "references": [
    "http://www.w3.org/ns/odrl/2/anonymize"
   ]
  },
  "appending": {
   "action": "append",
+  "activity": "appending",
   "references": [
    "http://www.w3.org/ns/odrl/2/append"
   ]
  },
  "appraising": {
   "action": "appraise",
+  "activity": "appraising",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/app"
   ]
  },
  "appraise": {
   "action": "select",
+  "activity": "selecting",
   "references": []
  },
  "appraisal": {
   "action": "appraise",
+  "activity": "appraising",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/app"
   ]
  },
- "library": {
+ "archiving": {
   "action": "archive",
+  "activity": "archiving",
   "references": [
    "http://www.w3.org/ns/odrl/2/archive"
   ]
  },
- "archive": {
+ "library": {
   "action": "archive",
+  "activity": "archiving",
   "references": [
    "http://www.w3.org/ns/odrl/2/archive"
   ]
  },
  "repository": {
   "action": "archive",
+  "activity": "archiving",
+  "references": [
+   "http://www.w3.org/ns/odrl/2/archive"
+  ]
+ },
+ "archive": {
+  "action": "archive",
+  "activity": "archiving",
   "references": [
    "http://www.w3.org/ns/odrl/2/archive"
   ]
  },
  "archival": {
   "action": "archive",
-  "references": [
-   "http://www.w3.org/ns/odrl/2/archive"
-  ]
- },
- "archiving": {
-  "action": "archive",
+  "activity": "archiving",
   "references": [
    "http://www.w3.org/ns/odrl/2/archive"
   ]
  },
  "attribute": {
   "action": "attribute",
-  "references": [
-   "http://creativecommons.org/ns#Attribution"
-  ]
- },
- "attributing": {
-  "action": "attribute",
-  "references": [
-   "http://creativecommons.org/ns#Attribution"
-  ]
- },
- "attribution": {
-  "action": "attribute",
+  "activity": "attributing",
   "references": [
    "http://creativecommons.org/ns#Attribution"
   ]
  },
  "cite": {
   "action": "cite",
+  "activity": "citing",
   "references": []
+ },
+ "attributing": {
+  "action": "attribute",
+  "activity": "attributing",
+  "references": [
+   "http://creativecommons.org/ns#Attribution"
+  ]
+ },
+ "attribution": {
+  "action": "attribute",
+  "activity": "attributing",
+  "references": [
+   "http://creativecommons.org/ns#Attribution"
+  ]
  },
  "auditing": {
   "action": "audit",
+  "activity": "auditing",
   "references": []
  },
  "audit": {
   "action": "audit",
+  "activity": "auditing",
   "references": []
  },
  "authenticity": {
   "action": "authenticate",
+  "activity": "authenticating",
   "references": []
  },
  "authentication": {
   "action": "authenticate",
-  "references": []
- },
- "authenticate": {
-  "action": "authenticate",
+  "activity": "authenticating",
   "references": []
  },
  "authenticating": {
   "action": "authenticate",
+  "activity": "authenticating",
   "references": []
  },
- "integrity": {
+ "authenticate": {
   "action": "authenticate",
+  "activity": "authenticating",
   "references": []
  },
  "right": {
   "action": "authorize",
-  "references": []
- },
- "authorize": {
-  "action": "authorize",
-  "references": []
- },
- "ethics": {
-  "action": "authorize",
-  "references": []
- },
- "authority": {
-  "action": "authorize",
-  "references": []
- },
- "rights": {
-  "action": "authorize",
-  "references": []
- },
- "authorization": {
-  "action": "authorize",
+  "activity": "authorizing",
   "references": []
  },
  "authorizing": {
   "action": "authorize",
+  "activity": "authorizing",
+  "references": []
+ },
+ "authority": {
+  "action": "authorize",
+  "activity": "authorizing",
+  "references": []
+ },
+ "authorization": {
+  "action": "authorize",
+  "activity": "authorizing",
+  "references": []
+ },
+ "authorize": {
+  "action": "authorize",
+  "activity": "authorizing",
+  "references": []
+ },
+ "rights": {
+  "action": "authorize",
+  "activity": "authorizing",
   "references": []
  },
  "avail": {
   "action": "avail",
-  "references": []
- },
- "availability": {
-  "action": "avail",
+  "activity": "availing",
   "references": []
  },
  "availing": {
   "action": "avail",
+  "activity": "availing",
   "references": []
  },
- "behave": {
-  "action": "behave",
-  "references": []
- },
- "behaving": {
-  "action": "behave",
+ "availability": {
+  "action": "avail",
+  "activity": "availing",
   "references": []
  },
  "behaviour": {
   "action": "behave",
+  "activity": "behaving",
+  "references": []
+ },
+ "behaving": {
+  "action": "behave",
+  "activity": "behaving",
+  "references": []
+ },
+ "behave": {
+  "action": "behave",
+  "activity": "behaving",
   "references": []
  },
  "brand": {
   "action": "identify",
+  "activity": "identifying",
   "references": []
  },
  "branding": {
   "action": "brand",
-  "references": []
- },
- "canceling": {
-  "action": "cancel",
-  "references": []
- },
- "cancel": {
-  "action": "cancel",
+  "activity": "branding",
   "references": []
  },
  "cancellation": {
   "action": "cancel",
+  "activity": "canceling",
   "references": []
  },
- "capture": {
+ "cancel": {
+  "action": "cancel",
+  "activity": "canceling",
+  "references": []
+ },
+ "canceling": {
+  "action": "cancel",
+  "activity": "canceling",
+  "references": []
+ },
+ "capturing": {
   "action": "capture",
+  "activity": "capturing",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/cap"
   ]
  },
- "capturing": {
+ "capture": {
   "action": "capture",
+  "activity": "capturing",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/cap"
   ]
  },
  "catalogue": {
   "action": "catalogue",
+  "activity": "cataloguing",
   "references": []
  },
  "cataloguing": {
   "action": "catalogue",
-  "references": []
- },
- "change": {
-  "action": "change",
+  "activity": "cataloguing",
   "references": []
  },
  "changing": {
   "action": "change",
+  "activity": "changing",
+  "references": []
+ },
+ "change": {
+  "action": "change",
+  "activity": "changing",
   "references": []
  },
  "charging": {
   "action": "charge",
+  "activity": "charging",
   "references": []
  },
  "charge": {
   "action": "charge",
-  "references": []
- },
- "check": {
-  "action": "check",
+  "activity": "charging",
   "references": []
  },
  "checking": {
   "action": "check",
+  "activity": "checking",
   "references": []
  },
- "citation": {
-  "action": "cite",
+ "check": {
+  "action": "check",
+  "activity": "checking",
   "references": []
  },
  "citing": {
   "action": "cite",
+  "activity": "citing",
+  "references": []
+ },
+ "citation": {
+  "action": "cite",
+  "activity": "citing",
   "references": []
  },
  "classifying": {
   "action": "classify",
-  "references": []
- },
- "classification": {
-  "action": "classify",
+  "activity": "classifying",
   "references": []
  },
  "classify": {
   "action": "classify",
+  "activity": "classifying",
+  "references": []
+ },
+ "classification": {
+  "action": "classify",
+  "activity": "classifying",
   "references": []
  },
  "collaborate": {
   "action": "collaborate",
-  "references": []
- },
- "collaboration": {
-  "action": "collaborate",
+  "activity": "collaborating",
   "references": []
  },
  "collaborating": {
   "action": "collaborate",
+  "activity": "collaborating",
   "references": []
  },
- "collect": {
-  "action": "collect",
+ "collaboration": {
+  "action": "collaborate",
+  "activity": "collaborating",
   "references": []
  },
  "collection": {
   "action": "collect",
+  "activity": "collecting",
+  "references": []
+ },
+ "collect": {
+  "action": "collect",
+  "activity": "collecting",
   "references": []
  },
  "collecting": {
   "action": "collect",
+  "activity": "collecting",
   "references": []
  },
  "commercialize": {
   "action": "commercialize",
+  "activity": "commercializing",
   "references": [
    "http://creativecommons.org/ns#CommericalUse"
   ]
  },
  "commercialization": {
   "action": "commercialize",
+  "activity": "commercializing",
   "references": [
    "http://creativecommons.org/ns#CommericalUse"
   ]
  },
  "commercializing": {
   "action": "commercialize",
+  "activity": "commercializing",
   "references": [
    "http://creativecommons.org/ns#CommericalUse"
   ]
  },
+ "compensation": {
+  "action": "compensate",
+  "activity": "compensating",
+  "references": [
+   "http://www.w3.org/ns/odrl/2/compensate"
+  ]
+ },
  "compensating": {
   "action": "compensate",
+  "activity": "compensating",
   "references": [
    "http://www.w3.org/ns/odrl/2/compensate"
   ]
  },
  "compensate": {
   "action": "compensate",
+  "activity": "compensating",
   "references": [
    "http://www.w3.org/ns/odrl/2/compensate"
-  ]
- },
- "compensation": {
-  "action": "compensate",
-  "references": [
-   "http://www.w3.org/ns/odrl/2/compensate"
-  ]
- },
- "compilation": {
-  "action": "compile",
-  "references": [
-   "http://id.loc.gov/vocabulary/preservation/eventType/cop"
   ]
  },
  "compile": {
   "action": "compile",
+  "activity": "compiling",
+  "references": [
+   "http://id.loc.gov/vocabulary/preservation/eventType/cop"
+  ]
+ },
+ "compilation": {
+  "action": "compile",
+  "activity": "compiling",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/cop"
   ]
  },
  "compiling": {
   "action": "compile",
+  "activity": "compiling",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/cop"
   ]
  },
  "complying": {
   "action": "comply",
-  "references": []
- },
- "compliance": {
-  "action": "comply",
+  "activity": "complying",
   "references": []
  },
  "comply": {
   "action": "comply",
+  "activity": "complying",
   "references": []
+ },
+ "compliance": {
+  "action": "comply",
+  "activity": "complying",
+  "references": []
+ },
+ "compressing": {
+  "action": "compress",
+  "activity": "compressing",
+  "references": [
+   "http://id.loc.gov/vocabulary/preservation/eventType/com"
+  ]
  },
  "compression": {
   "action": "compress",
+  "activity": "compressing",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/com"
   ]
  },
  "compress": {
   "action": "compress",
-  "references": [
-   "http://id.loc.gov/vocabulary/preservation/eventType/com"
-  ]
- },
- "compressing": {
-  "action": "compress",
+  "activity": "compressing",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/com"
   ]
  },
  "conducting": {
   "action": "conduct",
+  "activity": "conducting",
   "references": []
  },
  "conduct": {
   "action": "conduct",
+  "activity": "conducting",
   "references": []
  },
  "consenting": {
   "action": "consent",
+  "activity": "consenting",
   "references": [
    "http://www.w3.org/ns/odrl/2/obtainConsent"
   ]
  },
  "consent": {
   "action": "consent",
+  "activity": "consenting",
   "references": [
    "http://www.w3.org/ns/odrl/2/obtainConsent"
   ]
  },
- "conserving": {
-  "action": "conserve",
-  "references": []
- },
  "conservation": {
   "action": "conserve",
+  "activity": "conserving",
+  "references": []
+ },
+ "conserving": {
+  "action": "conserve",
+  "activity": "conserving",
   "references": []
  },
  "conserve": {
   "action": "conserve",
-  "references": []
- },
- "continuing": {
-  "action": "continue",
-  "references": []
- },
- "continue": {
-  "action": "continue",
+  "activity": "conserving",
   "references": []
  },
  "continuation": {
   "action": "continue",
+  "activity": "continuing",
   "references": []
  },
- "controlling": {
-  "action": "control",
+ "continue": {
+  "action": "continue",
+  "activity": "continuing",
+  "references": []
+ },
+ "continuing": {
+  "action": "continue",
+  "activity": "continuing",
   "references": []
  },
  "control": {
   "action": "control",
+  "activity": "controlling",
+  "references": []
+ },
+ "controlling": {
+  "action": "control",
+  "activity": "controlling",
+  "references": []
+ },
+ "copy": {
+  "action": "copy",
+  "activity": "copying",
+  "references": []
+ },
+ "copying": {
+  "action": "copy",
+  "activity": "copying",
   "references": []
  },
  "reproduce": {
   "action": "reproduce",
+  "activity": "reproducing",
   "references": [
    "http://www.w3.org/ns/odrl/2/reproduce",
    "http://creativecommons.org/ns#Reproduction"
   ]
  },
- "copy": {
-  "action": "copy",
-  "references": []
- },
- "copying": {
-  "action": "copy",
+ "copyrighting": {
+  "action": "copyright",
+  "activity": "copyrighting",
   "references": []
  },
  "copyright": {
   "action": "protect",
-  "references": []
- },
- "copyrighting": {
-  "action": "copyright",
+  "activity": "protecting",
   "references": []
  },
  "creation": {
   "action": "create",
+  "activity": "creating",
   "references": [
    "http://www.w3.org/ns/odrl/2/create",
    "http://id.loc.gov/vocabulary/preservation/eventType/cre"
@@ -567,6 +689,7 @@
  },
  "create": {
   "action": "create",
+  "activity": "creating",
   "references": [
    "http://www.w3.org/ns/odrl/2/create",
    "http://id.loc.gov/vocabulary/preservation/eventType/cre"
@@ -574,108 +697,128 @@
  },
  "creating": {
   "action": "create",
+  "activity": "creating",
   "references": [
    "http://www.w3.org/ns/odrl/2/create",
    "http://id.loc.gov/vocabulary/preservation/eventType/cre"
   ]
  },
- "curating": {
-  "action": "curate",
-  "references": []
- },
  "curate": {
   "action": "curate",
+  "activity": "curating",
   "references": []
  },
- "curator": {
+ "curating": {
   "action": "curate",
+  "activity": "curating",
   "references": []
  },
  "curation": {
   "action": "curate",
+  "activity": "curating",
   "references": []
  },
- "deaccessioning": {
-  "action": "deaccess",
-  "references": [
-   "http://id.loc.gov/vocabulary/preservation/eventType/dea"
-  ]
+ "curator": {
+  "action": "curate",
+  "activity": "curating",
+  "references": []
  },
  "deaccess": {
   "action": "deaccess",
+  "activity": " deaccessioning",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/dea"
   ]
  },
  "deaccessing": {
   "action": "deaccess",
+  "activity": " deaccessioning",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/dea"
   ]
  },
  "deaccession": {
   "action": "deaccess",
+  "activity": " deaccessioning",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/dea"
   ]
  },
- "decide": {
+ "deaccessioning": {
+  "action": "deaccess",
+  "activity": " deaccessioning",
+  "references": [
+   "http://id.loc.gov/vocabulary/preservation/eventType/dea"
+  ]
+ },
+ "decision": {
   "action": "decide",
+  "activity": "deciding",
   "references": []
  },
  "deciding": {
   "action": "decide",
+  "activity": "deciding",
   "references": []
  },
- "decision": {
+ "decide": {
   "action": "decide",
+  "activity": "deciding",
   "references": []
+ },
+ "decompressing": {
+  "action": "decompress",
+  "activity": "decompressing",
+  "references": [
+   "http://id.loc.gov/vocabulary/preservation/eventType/dec"
+  ]
  },
  "decompression": {
   "action": "decompress",
+  "activity": "decompressing",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/dec"
   ]
  },
  "decompress": {
   "action": "decompress",
+  "activity": "decompressing",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/dec"
-  ]
- },
- "decompressing": {
-  "action": "decompress",
-  "references": [
-   "http://id.loc.gov/vocabulary/preservation/eventType/dec"
-  ]
- },
- "decryption": {
-  "action": "decrypt",
-  "references": [
-   "http://id.loc.gov/vocabulary/preservation/eventType/der"
   ]
  },
  "decrypting": {
   "action": "decrypt",
+  "activity": "decrypting",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/der"
   ]
  },
  "decrypt": {
   "action": "decrypt",
+  "activity": "decrypting",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/der"
   ]
  },
- "deletion": {
+ "decryption": {
+  "action": "decrypt",
+  "activity": "decrypting",
+  "references": [
+   "http://id.loc.gov/vocabulary/preservation/eventType/der"
+  ]
+ },
+ "deleting": {
   "action": "delete",
+  "activity": "deleting",
   "references": [
    "http://www.w3.org/ns/odrl/2/delete",
    "http://id.loc.gov/vocabulary/preservation/eventType/del"
   ]
  },
- "deleting": {
+ "deletion": {
   "action": "delete",
+  "activity": "deleting",
   "references": [
    "http://www.w3.org/ns/odrl/2/delete",
    "http://id.loc.gov/vocabulary/preservation/eventType/del"
@@ -683,97 +826,132 @@
  },
  "delete": {
   "action": "delete",
+  "activity": "deleting",
   "references": [
    "http://www.w3.org/ns/odrl/2/delete",
    "http://id.loc.gov/vocabulary/preservation/eventType/del"
   ]
  },
- "depositor": {
+ "depositing": {
   "action": "deposit",
+  "activity": "depositing",
   "references": []
  },
  "deposition": {
   "action": "deposit",
+  "activity": "depositing",
   "references": []
  },
  "deposit": {
   "action": "deposit",
+  "activity": "depositing",
   "references": []
  },
- "depositing": {
+ "depositor": {
   "action": "deposit",
+  "activity": "depositing",
   "references": []
- },
- "deriving": {
-  "action": "derive",
-  "references": [
-   "http://www.w3.org/ns/odrl/2/derive"
-  ]
  },
  "derive": {
   "action": "derive",
+  "activity": "deriving",
   "references": [
    "http://www.w3.org/ns/odrl/2/derive"
   ]
  },
  "derivation": {
   "action": "derive",
+  "activity": "deriving",
   "references": [
    "http://www.w3.org/ns/odrl/2/derive"
   ]
  },
+ "deriving": {
+  "action": "derive",
+  "activity": "deriving",
+  "references": [
+   "http://www.w3.org/ns/odrl/2/derive"
+  ]
+ },
+ "develop": {
+  "action": "develop",
+  "activity": "developing",
+  "references": []
+ },
  "developing": {
   "action": "develop",
+  "activity": "developing",
   "references": []
  },
  "development": {
   "action": "develop",
+  "activity": "developing",
   "references": []
  },
- "develop": {
-  "action": "develop",
-  "references": []
- },
- "digitize": {
+ "digitization": {
   "action": "digitize",
+  "activity": "digitizing",
   "references": [
    "http://www.w3.org/ns/odrl/2/digitize"
   ]
  },
- "digitization": {
+ "digitize": {
   "action": "digitize",
+  "activity": "digitizing",
   "references": [
    "http://www.w3.org/ns/odrl/2/digitize"
   ]
  },
  "digitizing": {
   "action": "digitize",
+  "activity": "digitizing",
   "references": [
    "http://www.w3.org/ns/odrl/2/digitize"
   ]
  },
- "disclaiming": {
-  "action": "disclaim",
-  "references": []
- },
  "disclaim": {
   "action": "disclaim",
+  "activity": "disclaiming",
   "references": []
  },
- "disclosure": {
-  "action": "disclose",
+ "disclaiming": {
+  "action": "disclaim",
+  "activity": "disclaiming",
   "references": []
  },
  "disclose": {
   "action": "disclose",
+  "activity": "disclosing",
+  "references": []
+ },
+ "disclosure": {
+  "action": "disclose",
+  "activity": "disclosing",
   "references": []
  },
  "disclosing": {
   "action": "disclose",
+  "activity": "disclosing",
+  "references": []
+ },
+ "discontinue": {
+  "action": "discontinue",
+  "activity": "discontinuing",
+  "references": []
+ },
+ "discontinuing": {
+  "action": "discontinue",
+  "activity": "discontinuing",
+  "references": []
+ },
+ "discontinuation": {
+  "action": "discontinue",
+  "activity": "discontinuing",
   "references": []
  },
  "displaying": {
   "action": "display",
+  "activity": "displaying",
   "references": [
    "http://www.w3.org/ns/odrl/2/display",
    "http://id.loc.gov/vocabulary/preservation/eventType/dsp"
@@ -781,6 +959,7 @@
  },
  "display": {
   "action": "display",
+  "activity": "displaying",
   "references": [
    "http://www.w3.org/ns/odrl/2/display",
    "http://id.loc.gov/vocabulary/preservation/eventType/dsp"
@@ -788,97 +967,123 @@
  },
  "dispose": {
   "action": "dispose",
+  "activity": "disposing",
   "references": []
  },
  "disposing": {
   "action": "dispose",
+  "activity": "disposing",
   "references": []
  },
  "disposal": {
   "action": "dispose",
+  "activity": "disposing",
   "references": []
- },
- "disseminating": {
-  "action": "disseminate",
-  "references": [
-   "http://id.loc.gov/vocabulary/preservation/eventType/dis"
-  ]
  },
  "dissemination": {
   "action": "disseminate",
+  "activity": "disseminating",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/dis"
   ]
  },
  "disseminate": {
   "action": "disseminate",
+  "activity": "disseminating",
+  "references": [
+   "http://id.loc.gov/vocabulary/preservation/eventType/dis"
+  ]
+ },
+ "disseminating": {
+  "action": "disseminate",
+  "activity": "disseminating",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/dis"
   ]
  },
  "distributing": {
   "action": "distribute",
+  "activity": "distributing",
   "references": [
    "http://www.w3.org/ns/odrl/2/distribute"
   ]
  },
  "distribution": {
   "action": "distribute",
+  "activity": "distributing",
   "references": [
    "http://www.w3.org/ns/odrl/2/distribute"
   ]
  },
  "distribute": {
   "action": "distribute",
+  "activity": "distributing",
   "references": [
    "http://www.w3.org/ns/odrl/2/distribute"
   ]
  },
- "dividing": {
+ "division": {
   "action": "divide",
+  "activity": "dividing",
   "references": []
  },
  "divide": {
   "action": "divide",
+  "activity": "dividing",
   "references": []
  },
- "division": {
+ "dividing": {
   "action": "divide",
+  "activity": "dividing",
   "references": []
  },
  "dropping": {
   "action": "drop",
+  "activity": "dropping",
   "references": [
    "https://w3id.org/ods/drop"
   ]
  },
  "drop": {
   "action": "drop",
+  "activity": "dropping",
   "references": [
    "https://w3id.org/ods/drop"
   ]
  },
- "embargoing": {
+ "moratorium": {
   "action": "embargo",
+  "activity": "embargoing",
   "references": []
  },
  "embargo": {
   "action": "embargo",
+  "activity": "embargoing",
   "references": []
  },
- "moratorium": {
+ "embargoing": {
   "action": "embargo",
+  "activity": "embargoing",
+  "references": []
+ },
+ "emulate": {
+  "action": "emulate",
+  "activity": "emulating",
+  "references": []
+ },
+ "emulation": {
+  "action": "emulate",
+  "activity": "emulating",
+  "references": []
+ },
+ "emulating": {
+  "action": "emulate",
+  "activity": "emulating",
   "references": []
  },
  "encrypt": {
   "action": "encrypt",
-  "references": [
-   "https://w3id.org/ods/encrypt",
-   "http://id.loc.gov/vocabulary/preservation/eventType/enc"
-  ]
- },
- "encrypting": {
-  "action": "encrypt",
+  "activity": "encrypting",
   "references": [
    "https://w3id.org/ods/encrypt",
    "http://id.loc.gov/vocabulary/preservation/eventType/enc"
@@ -886,6 +1091,15 @@
  },
  "encryption": {
   "action": "encrypt",
+  "activity": "encrypting",
+  "references": [
+   "https://w3id.org/ods/encrypt",
+   "http://id.loc.gov/vocabulary/preservation/eventType/enc"
+  ]
+ },
+ "encrypting": {
+  "action": "encrypt",
+  "activity": "encrypting",
   "references": [
    "https://w3id.org/ods/encrypt",
    "http://id.loc.gov/vocabulary/preservation/eventType/enc"
@@ -893,31 +1107,28 @@
  },
  "evaluating": {
   "action": "evaluate",
-  "references": [
-   "http://www.w3.org/ns/odrl/2/acceptEvaluate"
-  ]
- },
- "evaluation": {
-  "action": "evaluate",
+  "activity": "evaluating",
   "references": [
    "http://www.w3.org/ns/odrl/2/acceptEvaluate"
   ]
  },
  "evaluate": {
   "action": "evaluate",
+  "activity": "evaluating",
   "references": [
    "http://www.w3.org/ns/odrl/2/acceptEvaluate"
   ]
  },
- "executing": {
-  "action": "execute",
+ "evaluation": {
+  "action": "evaluate",
+  "activity": "evaluating",
   "references": [
-   "http://www.w3.org/ns/odrl/2/execute",
-   "http://id.loc.gov/vocabulary/preservation/eventType/exe"
+   "http://www.w3.org/ns/odrl/2/acceptEvaluate"
   ]
  },
  "execution": {
   "action": "execute",
+  "activity": "executing",
   "references": [
    "http://www.w3.org/ns/odrl/2/execute",
    "http://id.loc.gov/vocabulary/preservation/eventType/exe"
@@ -925,37 +1136,62 @@
  },
  "execute": {
   "action": "execute",
+  "activity": "executing",
   "references": [
    "http://www.w3.org/ns/odrl/2/execute",
    "http://id.loc.gov/vocabulary/preservation/eventType/exe"
   ]
  },
- "exhibiting": {
-  "action": "exhibit",
+ "executing": {
+  "action": "execute",
+  "activity": "executing",
+  "references": [
+   "http://www.w3.org/ns/odrl/2/execute",
+   "http://id.loc.gov/vocabulary/preservation/eventType/exe"
+  ]
+ },
+ "exit": {
+  "action": "exit",
+  "activity": "exiting",
   "references": []
  },
- "exhibition": {
+ "exiting": {
+  "action": "exit",
+  "activity": "exiting",
+  "references": []
+ },
+ "exhibiting": {
   "action": "exhibit",
+  "activity": "exhibiting",
   "references": []
  },
  "exhibit": {
   "action": "exhibit",
+  "activity": "exhibiting",
   "references": []
  },
- "exporting": {
+ "exhibition": {
+  "action": "exhibit",
+  "activity": "exhibiting",
+  "references": []
+ },
+ "export": {
   "action": "export",
+  "activity": "exporting",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/exp"
   ]
  },
- "export": {
+ "exporting": {
   "action": "export",
+  "activity": "exporting",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/exp"
   ]
  },
  "extract": {
   "action": "extract",
+  "activity": "extracting",
   "references": [
    "http://www.w3.org/ns/odrl/2/extract",
    "http://id.loc.gov/vocabulary/preservation/eventType/ext"
@@ -963,6 +1199,7 @@
  },
  "extraction": {
   "action": "extract",
+  "activity": "extracting",
   "references": [
    "http://www.w3.org/ns/odrl/2/extract",
    "http://id.loc.gov/vocabulary/preservation/eventType/ext"
@@ -970,6 +1207,7 @@
  },
  "extracting": {
   "action": "extract",
+  "activity": "extracting",
   "references": [
    "http://www.w3.org/ns/odrl/2/extract",
    "http://id.loc.gov/vocabulary/preservation/eventType/ext"
@@ -977,321 +1215,393 @@
  },
  "giving": {
   "action": "give",
+  "activity": "giving",
   "references": [
    "http://www.w3.org/ns/odrl/2/give"
   ]
  },
  "gift": {
   "action": "give",
+  "activity": "giving",
   "references": [
    "http://www.w3.org/ns/odrl/2/give"
   ]
  },
  "give": {
   "action": "give",
+  "activity": "giving",
   "references": [
    "http://www.w3.org/ns/odrl/2/give"
   ]
  },
  "granting": {
   "action": "grant",
+  "activity": "granting",
   "references": [
    "http://www.w3.org/ns/odrl/2/grantUse"
   ]
  },
  "grant": {
   "action": "grant",
+  "activity": "granting",
   "references": [
    "http://www.w3.org/ns/odrl/2/grantUse"
   ]
  },
- "hashing": {
-  "action": "hash",
-  "references": [
-   "https://w3id.org/ods/hash"
-  ]
- },
  "hash": {
   "action": "hash",
+  "activity": "hashing",
   "references": [
    "https://w3id.org/ods/hash"
   ]
  },
- "identify": {
+ "hashing": {
+  "action": "hash",
+  "activity": "hashing",
+  "references": [
+   "https://w3id.org/ods/hash"
+  ]
+ },
+ "pid": {
   "action": "identify",
+  "activity": "identifying",
   "references": []
  },
  "doi": {
   "action": "identify",
+  "activity": "identifying",
   "references": []
  },
- "identification": {
+ "identify": {
   "action": "identify",
-  "references": []
- },
- "identifier": {
-  "action": "identify",
+  "activity": "identifying",
   "references": []
  },
  "identifying": {
   "action": "identify",
+  "activity": "identifying",
   "references": []
  },
- "pid": {
+ "identification": {
   "action": "identify",
+  "activity": "identifying",
+  "references": []
+ },
+ "identifier": {
+  "action": "identify",
+  "activity": "identifying",
   "references": []
  },
  "inclusion": {
   "action": "include",
-  "references": [
-   "http://www.w3.org/ns/odrl/2/include"
-  ]
- },
- "include": {
-  "action": "include",
+  "activity": "including",
   "references": [
    "http://www.w3.org/ns/odrl/2/include"
   ]
  },
  "including": {
   "action": "include",
+  "activity": "including",
   "references": [
    "http://www.w3.org/ns/odrl/2/include"
   ]
  },
- "indexing": {
-  "action": "index",
+ "include": {
+  "action": "include",
+  "activity": "including",
   "references": [
-   "http://www.w3.org/ns/odrl/2/index"
+   "http://www.w3.org/ns/odrl/2/include"
   ]
  },
  "index": {
   "action": "index",
+  "activity": "indexing",
   "references": [
    "http://www.w3.org/ns/odrl/2/index"
   ]
  },
- "inform": {
-  "action": "inform",
+ "indexing": {
+  "action": "index",
+  "activity": "indexing",
   "references": [
-   "http://www.w3.org/ns/odrl/2/inform"
+   "http://www.w3.org/ns/odrl/2/index"
   ]
  },
  "information": {
   "action": "manage",
+  "activity": "managing",
   "references": []
+ },
+ "inform": {
+  "action": "inform",
+  "activity": "informing",
+  "references": [
+   "http://www.w3.org/ns/odrl/2/inform"
+  ]
  },
  "informing": {
   "action": "inform",
+  "activity": "informing",
   "references": [
    "http://www.w3.org/ns/odrl/2/inform"
   ]
  },
  "ingest": {
   "action": "ingest",
-  "references": [
-   "http://id.loc.gov/vocabulary/preservation/eventType/ing"
-  ]
- },
- "ingestion": {
-  "action": "ingest",
+  "activity": "ingesting",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/ing"
   ]
  },
  "ingesting": {
   "action": "ingest",
+  "activity": "ingesting",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/ing"
   ]
  },
- "installation": {
-  "action": "install",
+ "ingestion": {
+  "action": "ingest",
+  "activity": "ingesting",
   "references": [
-   "http://www.w3.org/ns/odrl/2/install"
+   "http://id.loc.gov/vocabulary/preservation/eventType/ing"
   ]
  },
  "installing": {
   "action": "install",
+  "activity": "installing",
+  "references": [
+   "http://www.w3.org/ns/odrl/2/install"
+  ]
+ },
+ "installation": {
+  "action": "install",
+  "activity": "installing",
   "references": [
    "http://www.w3.org/ns/odrl/2/install"
   ]
  },
  "install": {
   "action": "install",
+  "activity": "installing",
   "references": [
    "http://www.w3.org/ns/odrl/2/install"
   ]
  },
- "integrating": {
-  "action": "integrate",
-  "references": []
- },
  "integrate": {
   "action": "integrate",
+  "activity": "integrating",
+  "references": []
+ },
+ "integrating": {
+  "action": "integrate",
+  "activity": "integrating",
   "references": []
  },
  "integration": {
   "action": "integrate",
+  "activity": "integrating",
   "references": []
  },
  "interoperating": {
   "action": "interoperate",
-  "references": []
- },
- "interoperability": {
-  "action": "interoperate",
-  "references": []
- },
- "interface": {
-  "action": "interoperate",
+  "activity": "interoperating",
   "references": []
  },
  "api": {
   "action": "interoperate",
+  "activity": "interoperating",
   "references": []
  },
  "interoperate": {
   "action": "interoperate",
+  "activity": "interoperating",
   "references": []
  },
- "interpret": {
+ "interoperability": {
+  "action": "interoperate",
+  "activity": "interoperating",
+  "references": []
+ },
+ "interface": {
+  "action": "interoperate",
+  "activity": "interoperating",
+  "references": []
+ },
+ "interpreting": {
   "action": "interpret",
+  "activity": "interpreting",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/int"
   ]
  },
- "interpreting": {
+ "interpret": {
   "action": "interpret",
+  "activity": "interpreting",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/int"
   ]
  },
  "interpretation": {
   "action": "interpret",
+  "activity": "interpreting",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/int"
   ]
  },
- "leasing": {
-  "action": "lease",
-  "references": []
- },
  "lease": {
   "action": "lease",
+  "activity": "leasing",
+  "references": []
+ },
+ "leasing": {
+  "action": "lease",
+  "activity": "leasing",
   "references": []
  },
  "lending": {
   "action": "lend",
+  "activity": "lending",
   "references": []
  },
  "lend": {
   "action": "lend",
+  "activity": "lending",
   "references": []
  },
  "licensing": {
   "action": "license",
+  "activity": "licensing",
   "references": []
  },
  "license": {
   "action": "license",
+  "activity": "licensing",
   "references": []
  },
- "loan": {
-  "action": "loan",
+ "licence": {
+  "action": "license",
+  "activity": "licensing",
   "references": []
  },
  "loaning": {
   "action": "loan",
+  "activity": "loaning",
   "references": []
  },
- "log": {
-  "action": "log",
-  "references": [
-   "https://w3id.org/ods/log"
-  ]
+ "loan": {
+  "action": "loan",
+  "activity": "loaning",
+  "references": []
  },
  "loging": {
   "action": "log",
+  "activity": "loging",
   "references": [
    "https://w3id.org/ods/log"
   ]
  },
- "software": {
+ "log": {
+  "action": "log",
+  "activity": "loging",
+  "references": [
+   "https://w3id.org/ods/log"
+  ]
+ },
+ "data": {
   "action": "manage",
+  "activity": "managing",
   "references": []
  },
  "managing": {
   "action": "manage",
-  "references": []
- },
- "data": {
-  "action": "manage",
-  "references": []
- },
- "management": {
-  "action": "manage",
+  "activity": "managing",
   "references": []
  },
  "content": {
   "action": "manage",
+  "activity": "managing",
+  "references": []
+ },
+ "software": {
+  "action": "manage",
+  "activity": "managing",
   "references": []
  },
  "manage": {
   "action": "manage",
+  "activity": "managing",
   "references": []
  },
- "merging": {
-  "action": "merge",
+ "management": {
+  "action": "manage",
+  "activity": "managing",
   "references": []
  },
  "merge": {
   "action": "merge",
+  "activity": "merging",
   "references": []
  },
  "merger": {
   "action": "merge",
+  "activity": "merging",
+  "references": []
+ },
+ "merging": {
+  "action": "merge",
+  "activity": "merging",
   "references": []
  },
  "migrate": {
   "action": "migrate",
-  "references": [
-   "http://id.loc.gov/vocabulary/preservation/eventType/mig"
-  ]
- },
- "migration": {
-  "action": "migrate",
+  "activity": "migrating",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/mig"
   ]
  },
  "migrating": {
   "action": "migrate",
+  "activity": "migrating",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/mig"
   ]
  },
+ "migration": {
+  "action": "migrate",
+  "activity": "migrating",
+  "references": [
+   "http://id.loc.gov/vocabulary/preservation/eventType/mig"
+  ]
+ },
+ "missioning": {
+  "action": "mission",
+  "activity": "missioning",
+  "references": []
+ },
+ "mission": {
+  "action": "mission",
+  "activity": "missioning",
+  "references": []
+ },
  "mitigate": {
   "action": "mitigate",
+  "activity": "mitigating",
   "references": []
  },
  "mitigating": {
   "action": "mitigate",
+  "activity": "mitigating",
   "references": []
  },
  "mitigation": {
   "action": "mitigate",
+  "activity": "mitigating",
   "references": []
  },
  "modification": {
   "action": "modify",
-  "references": [
-   "http://www.w3.org/ns/odrl/2/modify",
-   "http://id.loc.gov/vocabulary/preservation/eventType/mod"
-  ]
- },
- "modifying": {
-  "action": "modify",
+  "activity": "modifying",
   "references": [
    "http://www.w3.org/ns/odrl/2/modify",
    "http://id.loc.gov/vocabulary/preservation/eventType/mod"
@@ -1299,67 +1609,86 @@
  },
  "modify": {
   "action": "modify",
+  "activity": "modifying",
   "references": [
    "http://www.w3.org/ns/odrl/2/modify",
    "http://id.loc.gov/vocabulary/preservation/eventType/mod"
   ]
  },
- "moving": {
-  "action": "move",
+ "modifying": {
+  "action": "modify",
+  "activity": "modifying",
   "references": [
-   "http://www.w3.org/ns/odrl/2/move"
+   "http://www.w3.org/ns/odrl/2/modify",
+   "http://id.loc.gov/vocabulary/preservation/eventType/mod"
   ]
  },
  "movement": {
   "action": "move",
+  "activity": "moving",
+  "references": [
+   "http://www.w3.org/ns/odrl/2/move"
+  ]
+ },
+ "moving": {
+  "action": "move",
+  "activity": "moving",
   "references": [
    "http://www.w3.org/ns/odrl/2/move"
   ]
  },
  "move": {
   "action": "move",
+  "activity": "moving",
   "references": [
    "http://www.w3.org/ns/odrl/2/move"
   ]
  },
+ "multiplying": {
+  "action": "multiply",
+  "activity": "multiplying",
+  "references": [
+   "https://w3id.org/ods/multiply"
+  ]
+ },
  "multiplication": {
   "action": "multiply",
+  "activity": "multiplying",
   "references": [
    "https://w3id.org/ods/multiply"
   ]
  },
  "multiply": {
   "action": "multiply",
+  "activity": "multiplying",
   "references": [
    "https://w3id.org/ods/multiply"
-  ]
- },
- "multiplying": {
-  "action": "multiply",
-  "references": [
-   "https://w3id.org/ods/multiply"
-  ]
- },
- "normalizing": {
-  "action": "normalize",
-  "references": [
-   "http://id.loc.gov/vocabulary/preservation/eventType/nor"
   ]
  },
  "normalization": {
   "action": "normalize",
+  "activity": "normalizing",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/nor"
   ]
  },
  "normalize": {
   "action": "normalize",
+  "activity": "normalizing",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/nor"
   ]
  },
- "notifying": {
+ "normalizing": {
+  "action": "normalize",
+  "activity": "normalizing",
+  "references": [
+   "http://id.loc.gov/vocabulary/preservation/eventType/nor"
+  ]
+ },
+ "notification": {
   "action": "notify",
+  "activity": "notifying",
   "references": [
    "https://w3id.org/ods/notify",
    "http://creativecommons.org/ns#Notice"
@@ -1367,134 +1696,163 @@
  },
  "notify": {
   "action": "notify",
+  "activity": "notifying",
   "references": [
    "https://w3id.org/ods/notify",
    "http://creativecommons.org/ns#Notice"
   ]
  },
- "notification": {
+ "notifying": {
   "action": "notify",
+  "activity": "notifying",
   "references": [
    "https://w3id.org/ods/notify",
    "http://creativecommons.org/ns#Notice"
   ]
  },
- "packing": {
+ "pack": {
   "action": "pack",
+  "activity": " packaging",
   "references": []
  },
  "packaging": {
   "action": "pack",
+  "activity": " packaging",
   "references": []
  },
- "pack": {
+ "packing": {
   "action": "pack",
-  "references": []
- },
- "payment": {
-  "action": "pay",
-  "references": []
- },
- "paying": {
-  "action": "pay",
+  "activity": " packaging",
   "references": []
  },
  "pay": {
   "action": "pay",
+  "activity": "paying",
   "references": []
  },
- "playing": {
+ "paying": {
+  "action": "pay",
+  "activity": "paying",
+  "references": []
+ },
+ "payment": {
+  "action": "pay",
+  "activity": "paying",
+  "references": []
+ },
+ "play": {
   "action": "play",
+  "activity": "playing",
   "references": [
    "http://www.w3.org/ns/odrl/2/play"
   ]
  },
- "play": {
+ "playing": {
   "action": "play",
+  "activity": "playing",
   "references": [
    "http://www.w3.org/ns/odrl/2/play"
   ]
  },
  "permit": {
   "action": "permit",
-  "references": []
- },
- "permission": {
-  "action": "permit",
+  "activity": "permiting",
   "references": []
  },
  "permiting": {
   "action": "permit",
+  "activity": "permiting",
+  "references": []
+ },
+ "permission": {
+  "action": "permit",
+  "activity": "permiting",
   "references": []
  },
  "practicing": {
   "action": "practice",
+  "activity": "practicing",
   "references": []
  },
  "practice": {
   "action": "practice",
+  "activity": "practicing",
   "references": []
  },
  "practising": {
   "action": "practise",
+  "activity": "practising",
   "references": []
  },
  "practise": {
   "action": "practise",
-  "references": []
- },
- "preparing": {
-  "action": "prepare",
-  "references": []
- },
- "prepare": {
-  "action": "prepare",
+  "activity": "practising",
   "references": []
  },
  "preparation": {
   "action": "prepare",
+  "activity": "preparing",
   "references": []
  },
- "presenting": {
+ "prepare": {
+  "action": "prepare",
+  "activity": "preparing",
+  "references": []
+ },
+ "preparing": {
+  "action": "prepare",
+  "activity": "preparing",
+  "references": []
+ },
+ "presentation": {
   "action": "present",
+  "activity": "presenting",
   "references": [
    "http://www.w3.org/ns/odrl/2/present"
   ]
  },
- "presentation": {
+ "presenting": {
   "action": "present",
+  "activity": "presenting",
   "references": [
    "http://www.w3.org/ns/odrl/2/present"
   ]
  },
  "present": {
   "action": "present",
+  "activity": "presenting",
   "references": [
    "http://www.w3.org/ns/odrl/2/present"
   ]
  },
- "preserve": {
+ "preservation": {
   "action": "preserve",
+  "activity": "preserving",
   "references": []
  },
  "preserving": {
   "action": "preserve",
+  "activity": "preserving",
   "references": []
  },
- "preservation": {
+ "preserve": {
   "action": "preserve",
-  "references": []
- },
- "preview": {
-  "action": "preview",
+  "activity": "preserving",
   "references": []
  },
  "previewing": {
   "action": "preview",
+  "activity": "previewing",
+  "references": []
+ },
+ "preview": {
+  "action": "preview",
+  "activity": "previewing",
   "references": []
  },
  "printing": {
   "action": "print",
+  "activity": "printing",
   "references": [
    "http://www.w3.org/ns/odrl/2/print",
    "http://id.loc.gov/vocabulary/preservation/eventType/prt"
@@ -1502,111 +1860,134 @@
  },
  "print": {
   "action": "print",
+  "activity": "printing",
   "references": [
    "http://www.w3.org/ns/odrl/2/print",
    "http://id.loc.gov/vocabulary/preservation/eventType/prt"
   ]
  },
- "protecting": {
+ "ipr": {
   "action": "protect",
-  "references": []
- },
- "confidentiality": {
-  "action": "protect",
-  "references": []
- },
- "privacy": {
-  "action": "protect",
-  "references": []
- },
- "intellectual": {
-  "action": "protect",
+  "activity": "protecting",
   "references": []
  },
  "protection": {
   "action": "protect",
+  "activity": "protecting",
   "references": []
  },
- "ipr": {
+ "intellectual": {
   "action": "protect",
+  "activity": "protecting",
   "references": []
  },
  "protect": {
   "action": "protect",
+  "activity": "protecting",
+  "references": []
+ },
+ "privacy": {
+  "action": "protect",
+  "activity": "protecting",
+  "references": []
+ },
+ "confidentiality": {
+  "action": "protect",
+  "activity": "protecting",
+  "references": []
+ },
+ "protecting": {
+  "action": "protect",
+  "activity": "protecting",
   "references": []
  },
  "processing": {
   "action": "process",
+  "activity": "processing",
   "references": [
    "https://w3id.org/oac#Processing"
   ]
  },
  "process": {
   "action": "process",
+  "activity": "processing",
   "references": [
    "https://w3id.org/oac#Processing"
   ]
  },
- "provision": {
-  "action": "provide",
-  "references": []
- },
  "provide": {
   "action": "provide",
+  "activity": "providing",
   "references": []
  },
  "providing": {
   "action": "provide",
+  "activity": "providing",
   "references": []
  },
- "publication": {
+ "provision": {
+  "action": "provide",
+  "activity": "providing",
+  "references": []
+ },
+ "publishing": {
   "action": "publish",
+  "activity": "publishing",
   "references": [
    "http://www.w3.org/ns/odrl/2/acceptPublish"
   ]
  },
- "publishing": {
+ "publication": {
   "action": "publish",
+  "activity": "publishing",
   "references": [
    "http://www.w3.org/ns/odrl/2/acceptPublish"
   ]
  },
  "publish": {
   "action": "publish",
+  "activity": "publishing",
   "references": [
    "http://www.w3.org/ns/odrl/2/acceptPublish"
   ]
  },
- "qualification": {
-  "action": "qualify",
-  "references": []
- },
- "quality": {
-  "action": "qualify",
-  "references": []
- },
  "qualify": {
   "action": "qualify",
+  "activity": "qualifying",
   "references": []
  },
  "qualifying": {
   "action": "qualify",
+  "activity": "qualifying",
+  "references": []
+ },
+ "qualification": {
+  "action": "qualify",
+  "activity": "qualifying",
+  "references": []
+ },
+ "quality": {
+  "action": "qualify",
+  "activity": "qualifying",
   "references": []
  },
  "quarantining": {
   "action": "quarantine",
+  "activity": "quarantining",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/qua"
   ]
  },
  "quarantine": {
   "action": "quarantine",
+  "activity": "quarantining",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/qua"
   ]
  },
  "query": {
   "action": "query",
+  "activity": "querying",
   "references": [
    "https://w3id.org/ods/query",
    "http://www.w3.org/ns/odrl/2/acceptQuery"
@@ -1614,165 +1995,205 @@
  },
  "querying": {
   "action": "query",
+  "activity": "querying",
   "references": [
    "https://w3id.org/ods/query",
    "http://www.w3.org/ns/odrl/2/acceptQuery"
   ]
  },
+ "quitting": {
+  "action": "quit",
+  "activity": "quitting",
+  "references": []
+ },
+ "quit": {
+  "action": "quit",
+  "activity": "quitting",
+  "references": []
+ },
+ "reader": {
+  "action": "read",
+  "activity": "reading",
+  "references": [
+   "http://www.w3.org/ns/odrl/2/read"
+  ]
+ },
  "read": {
   "action": "read",
+  "activity": "reading",
   "references": [
    "http://www.w3.org/ns/odrl/2/read"
   ]
  },
  "reading": {
   "action": "read",
+  "activity": "reading",
   "references": [
    "http://www.w3.org/ns/odrl/2/read"
   ]
  },
- "reader": {
-  "action": "read",
-  "references": [
-   "http://www.w3.org/ns/odrl/2/read"
-  ]
+ "reappraisal": {
+  "action": "reappraise",
+  "activity": "reappraising",
+  "references": []
  },
  "reappraising": {
   "action": "reappraise",
+  "activity": "reappraising",
   "references": []
  },
  "reappraise": {
   "action": "reappraise",
-  "references": []
- },
- "reappraisal": {
-  "action": "reappraise",
+  "activity": "reappraising",
   "references": []
  },
  "recover": {
   "action": "recover",
+  "activity": "recovering",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/rec"
   ]
  },
  "recovery": {
   "action": "recover",
+  "activity": "recovering",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/rec"
   ]
  },
  "recovering": {
   "action": "recover",
+  "activity": "recovering",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/rec"
   ]
  },
- "redact": {
-  "action": "redact",
-  "references": [
-   "http://id.loc.gov/vocabulary/preservation/eventType/red"
-  ]
- },
  "redacting": {
   "action": "redact",
+  "activity": "redacting",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/red"
   ]
  },
  "redaction": {
   "action": "redact",
+  "activity": "redacting",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/red"
   ]
  },
+ "redact": {
+  "action": "redact",
+  "activity": "redacting",
+  "references": [
+   "http://id.loc.gov/vocabulary/preservation/eventType/red"
+  ]
+ },
+ "redeposit": {
+  "action": "redeposit",
+  "activity": "redepositing",
+  "references": []
+ },
  "redepositing": {
   "action": "redeposit",
+  "activity": "redepositing",
   "references": []
  },
  "redeposition": {
   "action": "redeposit",
+  "activity": "redepositing",
   "references": []
  },
- "redeposit": {
-  "action": "redeposit",
-  "references": []
- },
- "refreshment": {
+ "refresh": {
   "action": "refresh",
+  "activity": "refreshing",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/ref"
   ]
  },
- "refresh": {
+ "refreshment": {
   "action": "refresh",
+  "activity": "refreshing",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/ref"
   ]
  },
  "refreshing": {
   "action": "refresh",
+  "activity": "refreshing",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/ref"
   ]
  },
- "release": {
-  "action": "release",
-  "references": []
- },
  "releasing": {
   "action": "release",
+  "activity": "releasing",
+  "references": []
+ },
+ "release": {
+  "action": "release",
+  "activity": "releasing",
   "references": []
  },
  "rendering": {
   "action": "render",
+  "activity": "rendering",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/ren"
   ]
  },
  "render": {
   "action": "render",
+  "activity": "rendering",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/ren"
   ]
  },
- "replacement": {
+ "replace": {
   "action": "replace",
+  "activity": "replacing",
   "references": [
    "https://w3id.org/ods/replace"
   ]
  },
- "replace": {
+ "replacement": {
   "action": "replace",
+  "activity": "replacing",
   "references": [
    "https://w3id.org/ods/replace"
   ]
  },
  "replacing": {
   "action": "replace",
+  "activity": "replacing",
   "references": [
    "https://w3id.org/ods/replace"
   ]
  },
+ "replicating": {
+  "action": "replicate",
+  "activity": "replicating",
+  "references": [
+   "http://id.loc.gov/vocabulary/preservation/eventType/rep"
+  ]
+ },
  "replication": {
   "action": "replicate",
+  "activity": "replicating",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/rep"
   ]
  },
  "replicate": {
   "action": "replicate",
-  "references": [
-   "http://id.loc.gov/vocabulary/preservation/eventType/rep"
-  ]
- },
- "replicating": {
-  "action": "replicate",
+  "activity": "replicating",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/rep"
   ]
  },
  "reproduction": {
   "action": "reproduce",
+  "activity": "reproducing",
   "references": [
    "http://www.w3.org/ns/odrl/2/reproduce",
    "http://creativecommons.org/ns#Reproduction"
@@ -1780,301 +2201,379 @@
  },
  "reproducing": {
   "action": "reproduce",
+  "activity": "reproducing",
   "references": [
    "http://www.w3.org/ns/odrl/2/reproduce",
    "http://creativecommons.org/ns#Reproduction"
   ]
  },
- "science": {
+ "researcher": {
   "action": "research",
-  "references": []
- },
- "research": {
-  "action": "research",
+  "activity": "researching",
   "references": []
  },
  "researching": {
   "action": "research",
+  "activity": "researching",
   "references": []
  },
- "researcher": {
+ "science": {
   "action": "research",
+  "activity": "researching",
   "references": []
  },
- "resile": {
-  "action": "resile",
-  "references": []
- },
- "resiling": {
-  "action": "resile",
+ "research": {
+  "action": "research",
+  "activity": "researching",
   "references": []
  },
  "resilience": {
   "action": "resile",
+  "activity": "resiling",
   "references": []
  },
- "retaining": {
-  "action": "retain",
+ "resiling": {
+  "action": "resile",
+  "activity": "resiling",
   "references": []
  },
- "retention": {
-  "action": "retain",
+ "resile": {
+  "action": "resile",
+  "activity": "resiling",
   "references": []
  },
  "retain": {
   "action": "retain",
+  "activity": "retaining",
   "references": []
  },
- "reusing": {
-  "action": "reuse",
+ "retention": {
+  "action": "retain",
+  "activity": "retaining",
+  "references": []
+ },
+ "retaining": {
+  "action": "retain",
+  "activity": "retaining",
   "references": []
  },
  "reuse": {
   "action": "reuse",
+  "activity": "reusing",
+  "references": []
+ },
+ "reusing": {
+  "action": "reuse",
+  "activity": "reusing",
   "references": []
  },
  "reusage": {
   "action": "reuse",
+  "activity": "reusing",
   "references": []
  },
- "review": {
+ "reviewing": {
   "action": "review",
+  "activity": "reviewing",
   "references": [
    "http://www.w3.org/ns/odrl/2/reviewPolicy"
   ]
  },
- "reviewing": {
+ "review": {
   "action": "review",
+  "activity": "reviewing",
   "references": [
    "http://www.w3.org/ns/odrl/2/reviewPolicy"
   ]
  },
  "reviewer": {
   "action": "review",
+  "activity": "reviewing",
   "references": [
    "http://www.w3.org/ns/odrl/2/reviewPolicy"
   ]
  },
- "revising": {
-  "action": "revise",
-  "references": []
- },
  "revise": {
   "action": "revise",
+  "activity": "revising",
   "references": []
  },
  "revision": {
   "action": "revise",
+  "activity": "revising",
   "references": []
  },
- "security": {
-  "action": "secure",
+ "revising": {
+  "action": "revise",
+  "activity": "revising",
   "references": []
  },
  "secure": {
   "action": "secure",
+  "activity": "securing",
+  "references": []
+ },
+ "security": {
+  "action": "secure",
+  "activity": "securing",
   "references": []
  },
  "securing": {
   "action": "secure",
+  "activity": "securing",
   "references": []
  },
  "selection": {
   "action": "select",
+  "activity": "selecting",
   "references": []
  },
  "selecting": {
   "action": "select",
+  "activity": "selecting",
   "references": []
  },
  "select": {
   "action": "select",
+  "activity": "selecting",
   "references": []
- },
- "selling": {
-  "action": "sell",
-  "references": [
-   "http://www.w3.org/ns/odrl/2/sell"
-  ]
  },
  "customer": {
   "action": "sell",
-  "references": [
-   "http://www.w3.org/ns/odrl/2/sell"
-  ]
- },
- "sale": {
-  "action": "sell",
+  "activity": "selling",
   "references": [
    "http://www.w3.org/ns/odrl/2/sell"
   ]
  },
  "sell": {
   "action": "sell",
+  "activity": "selling",
   "references": [
    "http://www.w3.org/ns/odrl/2/sell"
   ]
  },
+ "sale": {
+  "action": "sell",
+  "activity": "selling",
+  "references": [
+   "http://www.w3.org/ns/odrl/2/sell"
+  ]
+ },
+ "selling": {
+  "action": "sell",
+  "activity": "selling",
+  "references": [
+   "http://www.w3.org/ns/odrl/2/sell"
+  ]
+ },
+ "service": {
+  "action": "serve",
+  "activity": "serving",
+  "references": []
+ },
  "serving": {
   "action": "serve",
+  "activity": "serving",
   "references": []
  },
  "serve": {
   "action": "serve",
-  "references": []
- },
- "service": {
-  "action": "serve",
+  "activity": "serving",
   "references": []
  },
  "sharing": {
   "action": "share",
+  "activity": "sharing",
   "references": [
    "http://creativecommons.org/ns#Sharing"
   ]
  },
  "share": {
   "action": "share",
+  "activity": "sharing",
   "references": [
    "http://creativecommons.org/ns#Sharing"
   ]
  },
- "shuffling": {
-  "action": "shuffle",
-  "references": [
-   "https://w3id.org/ods/shuffle"
-  ]
- },
  "shuffle": {
   "action": "shuffle",
+  "activity": "shuffling",
   "references": [
    "https://w3id.org/ods/shuffle"
   ]
  },
- "split": {
-  "action": "split",
-  "references": []
+ "shuffling": {
+  "action": "shuffle",
+  "activity": "shuffling",
+  "references": [
+   "https://w3id.org/ods/shuffle"
+  ]
  },
  "splitting": {
   "action": "split",
+  "activity": "splitting",
+  "references": []
+ },
+ "split": {
+  "action": "split",
+  "activity": "splitting",
   "references": []
  },
  "storing": {
   "action": "store",
-  "references": []
- },
- "store": {
-  "action": "store",
+  "activity": "storing",
   "references": []
  },
  "storage": {
   "action": "store",
+  "activity": "storing",
   "references": []
  },
- "streaming": {
-  "action": "stream",
-  "references": [
-   "http://www.w3.org/ns/odrl/2/stream"
-  ]
+ "store": {
+  "action": "store",
+  "activity": "storing",
+  "references": []
  },
  "stream": {
   "action": "stream",
+  "activity": "streaming",
   "references": [
    "http://www.w3.org/ns/odrl/2/stream"
   ]
  },
- "submitter": {
-  "action": "submit",
-  "references": []
+ "streaming": {
+  "action": "stream",
+  "activity": "streaming",
+  "references": [
+   "http://www.w3.org/ns/odrl/2/stream"
+  ]
  },
  "submission": {
   "action": "submit",
+  "activity": "submiting",
   "references": []
  },
  "submit": {
   "action": "submit",
+  "activity": "submiting",
+  "references": []
+ },
+ "submitter": {
+  "action": "submit",
+  "activity": "submiting",
   "references": []
  },
  "submiting": {
   "action": "submit",
+  "activity": "submiting",
   "references": []
  },
  "sustaining": {
   "action": "sustain",
-  "references": []
- },
- "sustain": {
-  "action": "sustain",
+  "activity": "sustaining",
   "references": []
  },
  "sustainability": {
   "action": "sustain",
+  "activity": "sustaining",
+  "references": []
+ },
+ "sustain": {
+  "action": "sustain",
+  "activity": "sustaining",
   "references": []
  },
  "synchronize": {
   "action": "synchronize",
+  "activity": "synchronize",
   "references": [
    "http://www.w3.org/ns/odrl/2/synchronize"
   ]
  },
  "synchronization": {
   "action": "synchronize",
+  "activity": "synchronize",
   "references": [
    "http://www.w3.org/ns/odrl/2/synchronize"
   ]
  },
- "takedown": {
+ "take-down": {
   "action": "take-down",
+  "activity": "down taking",
   "references": []
  },
  "down taking": {
   "action": "take-down",
+  "activity": "down taking",
   "references": []
  },
- "take-down": {
+ "takedown": {
   "action": "take-down",
+  "activity": "down taking",
   "references": []
  },
- "tracking": {
+ "terminating": {
+  "action": "terminate",
+  "activity": "terminating",
+  "references": []
+ },
+ "termination": {
+  "action": "terminate",
+  "activity": "terminating",
+  "references": []
+ },
+ "terminate": {
+  "action": "terminate",
+  "activity": "terminating",
+  "references": []
+ },
+ "track": {
   "action": "track",
+  "activity": "tracking",
   "references": [
    "http://www.w3.org/ns/odrl/2/acceptTracking"
   ]
  },
- "track": {
+ "tracking": {
   "action": "track",
+  "activity": "tracking",
   "references": [
    "http://www.w3.org/ns/odrl/2/acceptTracking"
   ]
  },
  "train": {
   "action": "train",
+  "activity": "training",
   "references": [
    "http://www.w3.org/ns/odrl/2/acceptTrain"
   ]
  },
  "trainee": {
   "action": "train",
+  "activity": "training",
   "references": [
    "http://www.w3.org/ns/odrl/2/acceptTrain"
   ]
  },
  "training": {
   "action": "train",
+  "activity": "training",
   "references": [
    "http://www.w3.org/ns/odrl/2/acceptTrain"
   ]
  },
- "transfer": {
+ "transfering": {
   "action": "transfer",
+  "activity": "transfering",
   "references": [
    "http://www.w3.org/ns/odrl/2/transfer",
    "http://id.loc.gov/vocabulary/preservation/eventType/tra",
    "http://www.w3.org/ns/odrl/2/acceptTransform"
   ]
  },
- "transfering": {
+ "transfer": {
   "action": "transfer",
+  "activity": "transfering",
   "references": [
    "http://www.w3.org/ns/odrl/2/transfer",
    "http://id.loc.gov/vocabulary/preservation/eventType/tra",
@@ -2083,174 +2582,221 @@
  },
  "transform": {
   "action": "transform",
-  "references": [
-   "http://www.w3.org/ns/odrl/2/transform"
-  ]
- },
- "transforming": {
-  "action": "transform",
+  "activity": "transforming",
   "references": [
    "http://www.w3.org/ns/odrl/2/transform"
   ]
  },
  "transformation": {
   "action": "transform",
+  "activity": "transforming",
   "references": [
    "http://www.w3.org/ns/odrl/2/transform"
   ]
  },
+ "transforming": {
+  "action": "transform",
+  "activity": "transforming",
+  "references": [
+   "http://www.w3.org/ns/odrl/2/transform"
+  ]
+ },
+ "translate": {
+  "action": "translate",
+  "activity": "translating",
+  "references": [
+   "http://www.w3.org/ns/odrl/2/translate"
+  ]
+ },
  "translating": {
   "action": "translate",
+  "activity": "translating",
   "references": [
    "http://www.w3.org/ns/odrl/2/translate"
   ]
  },
  "translation": {
   "action": "translate",
-  "references": [
-   "http://www.w3.org/ns/odrl/2/translate"
-  ]
- },
- "translate": {
-  "action": "translate",
+  "activity": "translating",
   "references": [
    "http://www.w3.org/ns/odrl/2/translate"
   ]
  },
  "uninstalling": {
   "action": "uninstall",
+  "activity": "uninstalling",
   "references": [
    "http://www.w3.org/ns/odrl/2/uninstall"
   ]
  },
  "uninstall": {
   "action": "uninstall",
+  "activity": "uninstalling",
   "references": [
    "http://www.w3.org/ns/odrl/2/uninstall"
   ]
  },
  "uninstallation": {
   "action": "uninstall",
+  "activity": "uninstalling",
   "references": [
    "http://www.w3.org/ns/odrl/2/uninstall"
   ]
  },
  "unpack": {
   "action": "unpack",
+  "activity": "unpacking",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/unp"
   ]
  },
  "unpacking": {
   "action": "unpack",
+  "activity": "unpacking",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/unp"
   ]
  },
- "unquarantining": {
+ "unquarantine": {
   "action": "unquarantine",
+  "activity": "unquarantining",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/unq"
   ]
  },
- "unquarantine": {
+ "unquarantining": {
   "action": "unquarantine",
+  "activity": "unquarantining",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/unq"
   ]
+ },
+ "integrity": {
+  "action": "uphold",
+  "activity": "nan",
+  "references": []
+ },
+ "ethics": {
+  "action": "uphold",
+  "activity": "nan",
+  "references": []
+ },
+ "uphold": {
+  "action": "uphold",
+  "activity": "nan",
+  "references": []
  },
  "using": {
   "action": "use",
+  "activity": "using",
   "references": [
    "http://www.w3.org/ns/odrl/2/use"
   ]
  },
  "usage": {
   "action": "use",
+  "activity": "using",
   "references": [
    "http://www.w3.org/ns/odrl/2/use"
   ]
  },
  "use": {
   "action": "use",
+  "activity": "using",
   "references": [
    "http://www.w3.org/ns/odrl/2/use"
   ]
  },
  "user": {
   "action": "use",
+  "activity": "using",
   "references": [
    "http://www.w3.org/ns/odrl/2/use"
   ]
  },
+ "validating": {
+  "action": "validate",
+  "activity": "validating",
+  "references": [
+   "http://id.loc.gov/vocabulary/preservation/eventType/val"
+  ]
+ },
  "validate": {
   "action": "validate",
+  "activity": "validating",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/val"
   ]
  },
  "validation": {
   "action": "validate",
+  "activity": "validating",
   "references": [
    "http://id.loc.gov/vocabulary/preservation/eventType/val"
   ]
- },
- "validating": {
-  "action": "validate",
-  "references": [
-   "http://id.loc.gov/vocabulary/preservation/eventType/val"
-  ]
- },
- "verify": {
-  "action": "verify",
-  "references": []
  },
  "verification": {
   "action": "verify",
+  "activity": "verifying",
   "references": []
  },
  "verifying": {
   "action": "verify",
+  "activity": "verifying",
+  "references": []
+ },
+ "verify": {
+  "action": "verify",
+  "activity": "verifying",
   "references": []
  },
  "version": {
   "action": "version",
+  "activity": "versioning",
   "references": []
  },
  "versioning": {
   "action": "version",
+  "activity": "versioning",
   "references": []
- },
- "watermarking": {
-  "action": "watermark",
-  "references": [
-   "http://www.w3.org/ns/odrl/2/watermark"
-  ]
  },
  "watermark": {
   "action": "watermark",
+  "activity": "watermarking",
   "references": [
    "http://www.w3.org/ns/odrl/2/watermark"
   ]
  },
- "weed": {
-  "action": "weed",
-  "references": []
+ "watermarking": {
+  "action": "watermark",
+  "activity": "watermarking",
+  "references": [
+   "http://www.w3.org/ns/odrl/2/watermark"
+  ]
  },
  "weeding": {
   "action": "weed",
+  "activity": "weeding",
   "references": []
  },
- "writing": {
-  "action": "write",
+ "weed": {
+  "action": "weed",
+  "activity": "weeding",
   "references": []
  },
  "author": {
   "action": "write",
+  "activity": "writing",
+  "references": []
+ },
+ "writing": {
+  "action": "write",
+  "activity": "writing",
   "references": []
  },
  "write": {
   "action": "write",
+  "activity": "writing",
   "references": []
  }
 }
