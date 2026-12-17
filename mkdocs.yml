@@ -1,0 +1,43 @@
+site_name: Policy Classification Service
+site_description: The Policy Classification Service is designed as a REST service that identifies, parses, and classifies policy documents based on their textual content. In this context, a policy is any document that defines rules, terms, conditions, rights, or obligations governing the use of a resource.
+repo_url: https://github.com/EOSC-EDEN/wp2-policy-classification-service
+docs_dir: docs
+exclude_docs: |
+  casts/
+  requirements.txt
+  Dockerfile
+
+plugins:
+  - search
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+validation:
+  nav:
+    omitted_files: warn
+  links:
+    not_found: warn
+    anchors: warn
+
+nav:
+  - Home: index.md
+  - Tutorial: tutorial.md
+  - Reference: reference.md
