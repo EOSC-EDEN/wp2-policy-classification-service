@@ -2,23 +2,24 @@
 
 ## Branch Policy
 
-The `master` branch is the default branch
+The `main` branch is the default branch.
 
-### How to contribute
+### How to Contribute
 
-You can suggest changes to the content of this repository through Git pull requests:
-- If you are not among the repository owners, fork this repository
-- Clone your fork locally
-- Create a feature branch for your changes based on the `master` branch
+You can suggest changes to this repository through Git pull requests:
+
+- If you are not a repository owner, fork this repository.
+- Clone your fork locally.
+- Create a feature branch based on the `main` branch.
+- Commit and push your changes to your fork.
 
 ### Pull Request Process
 
-- Provide context for your changes in the pull request description
-- Link related issues, if relevant
-- Ask for merging into the `master` branch
-- Require a review from one or several of the repository contributors
+- Provide context for your changes in the pull request description.
+- Link related issues, if relevant.
+- Target the `main` branch for merging.
+- Request a review from one or more repository contributors.
 
-### For Repository Owners: Merging Process
+## Questions
 
-- After the pull request has been approved by at least one other contributor, you can merge the pull request
-- Prefer the "Squash and merge" option to merge multiple commits in a single one
+For questions or further information, please open a GitHub Issue or contact the repository maintainers.
